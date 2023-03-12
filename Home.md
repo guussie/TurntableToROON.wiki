@@ -68,9 +68,21 @@ Select "My Live Radio" in "My Library" and click on "Add station". Now click "Ad
 
 You can now play a vinyl record to the EntryPoint you have created. In Roon, choose the Radio station you just created and play from there.
 
-**Special note:**
+**Special notes:**
 
-Thye HifiBerry DAC+ADC Pro has both a DAC and an ADC (Analog to Digital Converter). The DAC has an output: the two RCA connectors on the board. The ADC has an input and this is the 3.5mm connector on the board. Connect the output of your turntable preamplifier to the ADC input of the HifiBerry board.
+### Connecting the HAT
+
+The HifiBerry DAC+ADC Pro has both a DAC and an ADC (Analog to Digital Converter). The DAC has an output: the two RCA connectors on the board. The ADC has an input and this is the 3.5mm connector on the board. Connect the output of your turntable preamplifier to the ADC input of the HifiBerry board.
 
 <img width="674" alt="image" src="https://user-images.githubusercontent.com/2110909/224563529-d2296b76-e0eb-401e-9942-e7b1307a5638.png">
 
+### Turntable connection & possible synchronisation limitations
+
+The turntable requires a special pre-amplifier that converts the RIAA signal with which the vinyl record has been produced.
+
+Some turntables have this preamplifier built-in, but most will require a separate preamplifier.
+
+You can use the preamplifier of one of the hifi systems you own. In that case, you can connect the line-out from the system to the HifiBerry DAC+ADC and you can play the sound through your system. However, in that case you cannot use that system as a Roon player. Playing the stream through other Roon players in your home is possible but there will be a synchronisation issue between your main system and the other systems caused by buffering.
+
+If you want to play the vinyl to all your systems without synchronisation issues, you will require a separate preamplifier with RIAA correction.
+ 
